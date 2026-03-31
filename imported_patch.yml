@@ -1,0 +1,77 @@
+Version: 1.2
+
+PPU-f2f7f7ea0444353884bb715152147c3a29f4e790:
+  "Freeze Mission Timer":
+    Games:
+      "Drakengard 3":
+        BLUS31197: [ "01.01" ]
+    Author: Keia
+    Notes: Test
+    Patch Version: 1.2
+    Patch:
+      - [ be32, 0x009F3F14, 0x48000148 ]
+  "Infinite Gold":
+    Games:
+      "Drakengard 3":
+        BLUS31197: [ "01.01" ]
+    Author: Keia
+    Notes: Test
+    Patch Version: 1.2
+    Patch:
+      - [ be32, 0x015EDE60, 0x809BFFF4 ]
+      - [ be32, 0x015EDE64, 0x3FC005F5 ]
+      - [ be32, 0x015EDE68, 0x63DEE0FF ]
+      - [ be32, 0x015EDE6C, 0x7C04F000 ]
+      - [ be32, 0x015EDE70, 0x80810074 ]
+      - [ be32, 0x015EDE74, 0x7C641810 ]
+      - [ be32, 0x015EDE78, 0x40820008 ]
+      - [ be32, 0x015EDE7C, 0x63C30000 ]
+      - [ be32, 0x015EDE80, 0x4E800020 ]
+      - [ be32, 0x000ECC58, 0x495EDE63 ]
+  "Max and Infinite Health":
+    Games:
+      "Drakengard 3":
+        BLUS31197: [ "01.01" ]
+    Author: Keia
+    Notes: Test
+    Patch Version: 1.2
+    Patch:
+      - [ be32, 0x009DF2FC, 0x807E07F0 ]
+      - [ be32, 0x009DF300, 0x7C641B78 ]
+      - [ be32, 0x009DF304, 0x909E07EC ]
+      - [ be32, 0x009DF308, 0x48000190 ]
+  "Infinite Blood Gauge":
+    Games:
+      "Drakengard 3":
+        BLUS31197: [ "01.01" ]
+    Author: Keia
+    Notes: Test
+    Patch Version: 1.2
+    Patch:
+      - [ be32, 0x0095B3C0, 0x83DF080C ]
+  "Level Max in One Mission":
+    Games:
+      "Drakengard 3":
+        BLUS31197: [ "01.01" ]
+    Author: Keia
+    Notes: Test
+    Patch Version: 1.2
+    Patch:
+      - [ be32, 0x0091C080, 0x91230008 ]
+      - [ be32, 0x0091D290, 0x90030008 ]
+  "Auto-play Branch D Final Boss":
+    Games:
+      "Drakengard 3":
+        BLUS31197: [ "01.01" ]
+    Author: Keia
+    Notes: Test
+    Patch Version: 1.2
+    Patch:
+      - [ be32, 0x0091DA28, 0xC03E0050 ]
+      - [ be32, 0x0091DA34, 0xC05E0058 ]
+      - [ be32, 0x0091DA38, 0xFC020800 ]
+      - [ be32, 0x0091DA3C, 0x4180015C ]
+
+
+
+
